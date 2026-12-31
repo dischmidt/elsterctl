@@ -39,3 +39,13 @@ examples/*
 
 
 LAST_STEP.txt
+
+# Virtual environment installed at the repository root (bin/, include/, lib/)
+bin/
+include/
+lib/
+lib64
+pyvenv.cfg
+
+# Local scratch output
+tmp/
