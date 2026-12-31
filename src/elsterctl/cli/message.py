@@ -7,6 +7,10 @@ from textwrap import dedent
 
 import click
 
+from elsterctl.application.message_check import (
+    MessageCheckRequest,
+    MessageCheckService,
+)
 from elsterctl.application.message_send import MessageSendRequest, MessageSendService
 from elsterctl.infrastructure.eric.errors import EricError
 from elsterctl.shared.cli_context import get_effective_transfer_mode
@@ -211,6 +215,54 @@ def send_message(
         else:
             click.echo(f"PDF not created (ERiC did not write {pdf_path}).")
     click.echo("Message submission completed.")
+
+
+@message.command("check")
+@click.option(
+    "--xml",
+    "xml_path",
+    type=click.Path(exists=True, dir_okay=False, path_type=Path),
+    required=True,
+    help="Path to the ERiC transfer XML to validate (nothing is sent).",
+)
+@click.option(
+    "--data-type-version",
+    envvar="ELSTER_DEFAULT_DATA_TYPE_VERSION",
+    default="TH11",
+    show_default=True,
+    help="ERiC data type version to validate against.",
+)
+@click.option(
+    "--hinweise/--no-hinweise",
+    "check_hints",
+    default=False,
+    show_default=True,
+    help=(
+        "Ask ERiC for non-blocking hints (ERIC_PRUEFE_HINWEISE). "
+        "Validation only — ERiC does not allow hints together with a send."
+    ),
+)
+def check_message(
+    xml_path: Path,
+    data_type_version: str,
+    check_hints: bool,
+) -> None:
+    """Validate a message XML without sending it to ELSTER."""
+    service = MessageCheckService()
+    request = MessageCheckRequest(
+        xml_path=xml_path,
+        data_type_version=data_type_version,
+        check_hints=check_hints,
+    )
+
+    try:
+        result = service.check(request)
+    except (ValueError, EricError) as exc:
+        raise click.ClickException(str(exc)) from exc
+
+    click.echo(f"ERiC result code: {result.result_code}")
+    if result.eric_response_xml:
+        click.echo(result.eric_response_xml)
 
 
 @message.command("fetch-inbox")

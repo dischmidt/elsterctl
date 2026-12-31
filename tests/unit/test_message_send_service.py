@@ -135,3 +135,4 @@ def test_message_send_service_passes_pdf_path(tmp_path: Path, monkeypatch) -> No
 
     assert created[0].last_kwargs is not None
     assert created[0].last_kwargs["pdf_path"] == pdf_path
+

@@ -28,6 +28,7 @@ class EricClient:
     ERIC_VALIDIERE = 1 << 1
     ERIC_SENDE = 1 << 2
     ERIC_DRUCKE = 1 << 5
+    ERIC_PRUEFE_HINWEISE = 1 << 7
 
     class _EricVerschluesselungsParameter(ctypes.Structure):
         _fields_ = [
@@ -170,6 +171,77 @@ class EricClient:
             eric_response_xml=eric_response_xml,
             server_response_xml=server_response_xml,
         )
+
+    def check_xml(
+        self,
+        *,
+        xml_payload: str,
+        data_type_version: str,
+        check_hints: bool = False,
+    ) -> str:
+        """Validate an XML payload without sending it.
+
+        ERiC only permits ERIC_PRUEFE_HINWEISE in validation-only use cases
+        (EBV-7/EBV-8) and never together with ERIC_SENDE, so the hint check
+        lives in this separate, non-sending call. No certificate is needed
+        (cryptoParameter must be NULL).
+        """
+        plugin_path = self._resolve_plugin_path()
+        log_path = os.getenv("ELSTER_ERIC_LOG")
+        init_code = self.initialize(
+            plugin_path, log_path.encode("utf-8") if log_path else None
+        )
+        if init_code != 0:
+            raise self._build_processing_error("ERiC initialization failed", init_code)
+
+        process_code: int | None = None
+        eric_response_buffer: ctypes.c_void_p | None = None
+        server_response_buffer: ctypes.c_void_p | None = None
+        try:
+            eric_response_buffer = self._create_response_buffer()
+            server_response_buffer = self._create_response_buffer()
+            flags = self.ERIC_VALIDIERE | (
+                self.ERIC_PRUEFE_HINWEISE if check_hints else 0
+            )
+            process_code = self._process_send(
+                xml_payload=xml_payload,
+                data_type_version=data_type_version,
+                flags=flags,
+                druck_params=None,
+                cert_params=None,
+                eric_response_buffer=eric_response_buffer,
+                server_response_buffer=server_response_buffer,
+            )
+            if process_code != 0:
+                buffer_details = ""
+                for label, buffer in (
+                    ("eric", eric_response_buffer),
+                    ("server", server_response_buffer),
+                ):
+                    if not buffer:
+                        continue
+                    try:
+                        content = self._read_response_buffer(buffer).strip()
+                    except EricProcessingError:
+                        content = ""
+                    if content:
+                        buffer_details += f"\n[{label} response] {content}"
+                raise self._build_processing_error(
+                    f"ERiC processing failed{buffer_details}", process_code
+                )
+
+            eric_response_xml = self._read_response_buffer(eric_response_buffer)
+        finally:
+            if eric_response_buffer:
+                self._free_response_buffer(eric_response_buffer)
+            if server_response_buffer:
+                self._free_response_buffer(server_response_buffer)
+
+            shutdown_code = self.shutdown()
+            if shutdown_code != 0 and (process_code is None or process_code == 0):
+                raise self._build_processing_error("ERiC shutdown failed", shutdown_code)
+
+        return eric_response_xml
 
     def _resolve_plugin_path(self) -> bytes:
         lib_path = os.getenv("ELSTER_ERIC_LIB")

@@ -36,3 +36,9 @@ PDF (Uebertragungsprotokoll, "Fuer Ihre Unterlagen"):
 ERiC erzeugt das PDF erst NACH Annahme durch den ELSTER-Annahmeserver
 (Schritt 5, eric_druck_parameter_t version 4, Flag ERIC_DRUCKE = 1<<5).
 Ohne Hersteller-ID scheitert der Lauf vorher, also entsteht (noch) kein PDF.
+
+Hinweisprüfung (ERIC_PRUEFE_HINWEISE) geht NICHT mit senden zusammen
+(ERiC: 610001218 "Kombination von Bearbeitungsflags ist nicht erlaubt",
+siehe Entwicklerhandbuch Tabelle 6-2: EBV-7/8/9 sind ohne Versand):
+    elsterctl message check --xml examples/test-message.xml \
+        --data-type-version SonstigeNachrichten_22 --hinweise
