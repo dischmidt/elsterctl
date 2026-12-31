@@ -66,7 +66,10 @@ class EricClient:
         signatures differ between wrapper generations.
         """
         plugin_path = self._resolve_plugin_path()
-        init_code = self.initialize(plugin_path, None)
+        log_path = os.getenv("ELSTER_ERIC_LOG")
+        init_code = self.initialize(
+            plugin_path, log_path.encode("utf-8") if log_path else None
+        )
         if init_code != 0:
             raise self._build_processing_error("ERiC initialization failed", init_code)
 
@@ -95,7 +98,22 @@ class EricClient:
                 server_response_buffer=server_response_buffer,
             )
             if process_code != 0:
-                raise self._build_processing_error("ERiC processing failed", process_code)
+                buffer_details = ""
+                for label, buffer in (
+                    ("eric", eric_response_buffer),
+                    ("server", server_response_buffer),
+                ):
+                    if not buffer:
+                        continue
+                    try:
+                        content = self._read_response_buffer(buffer).strip()
+                    except EricProcessingError:
+                        content = ""
+                    if content:
+                        buffer_details += f"\n[{label} response] {content}"
+                raise self._build_processing_error(
+                    f"ERiC processing failed{buffer_details}", process_code
+                )
 
             eric_response_xml = self._read_response_buffer(eric_response_buffer)
             server_response_xml = self._read_response_buffer(server_response_buffer)
