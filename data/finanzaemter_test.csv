@@ -1,0 +1,187 @@
+finanzamtsnummer,finanzamtsname,aenderung,bereich
+1096,TestfinanzamtSaarland,KEIN_DELTA,Test Saarland
+1097,Finanzschule(Edenkoben),KEIN_DELTA,Test Saarland
+1098,Testfinanzamt/SchulungsfinanzamtSaarland,KEIN_DELTA,Test Saarland
+1099,Test-LandeshauptkasseSaarland,KEIN_DELTA,Test Saarland
+1194,Berlin-Betreuungssystem,KEIN_DELTA,Test Berlin
+1195,Berlin-Referenzsystem,KEIN_DELTA,Test Berlin
+1196,Berlin-Schulungssystem,KEIN_DELTA,Test Berlin
+1197,Berlin-Testsystem,KEIN_DELTA,Test Berlin
+1198,Berlin-Abnahmesystem,KEIN_DELTA,Test Berlin
+2138,LFS-I(Schleswig-Holstein),KEIN_DELTA,Test Schleswig-Holstein
+2139,LFS-II(Schleswig-Holstein),KEIN_DELTA,Test Schleswig-Holstein
+2198,BiZSteuer-1BewertungfürGrundsteuer98,KEIN_DELTA,Test Schleswig-Holstein
+2293,TestfinanzamtHamburg,KEIN_DELTA,Test Hamburg
+2375,TestfinanzamtNiedersachsenStH-2375-,KEIN_DELTA,Test Niedersachsen
+2376,TestfinanzamtNiedersachsenStO-2376-,KEIN_DELTA,Test Niedersachsen
+2377,TestfinanzamtNiedersachsen-2377-,KEIN_DELTA,Test Niedersachsen
+2378,FHRintelnNds.-2378-,KEIN_DELTA,Test Niedersachsen
+2379,LFSBadEilsenNds.-2379-,KEIN_DELTA,Test Niedersachsen
+2388,TestfinanzamtNiedersachsen-2388-,KEIN_DELTA,Test Niedersachsen
+2389,TestfinanzamtNiedersachsen-2389-,KEIN_DELTA,Test Niedersachsen
+2394,TestfinanzamtNiedersachsen-2394-,KEIN_DELTA,Test Niedersachsen
+2396,TestfinanzamtNiedersachsen-2396-,KEIN_DELTA,Test Niedersachsen
+2397,TestfinanzamtNiedersachsen-2397-,KEIN_DELTA,Test Niedersachsen
+2398,TestfinanzamtNiedersachsen-2398-,KEIN_DELTA,Test Niedersachsen
+2497,Bremen-Schulungssystem,KEIN_DELTA,Test Bremen
+2653,HE_Testfinanzamt-2653-,KEIN_DELTA,Test Hessen
+2655,HE_Testfinanzamt-2655-,KEIN_DELTA,Test Hessen
+2657,HE_Testfinanzamt-2657-,KEIN_DELTA,Test Hessen
+2658,HE_Testfinanzamt-2658-,KEIN_DELTA,Test Hessen
+2660,HE_Testfinanzamt-2660-,KEIN_DELTA,Test Hessen
+2661,HE_Testfinanzamt-2661-,KEIN_DELTA,Test Hessen
+2662,HE_Testfinanzamt-2662-,KEIN_DELTA,Test Hessen
+2663,HE_Testfinanzamt-2663-,KEIN_DELTA,Test Hessen
+2670,HE_Testfinanzamt-2670-,KEIN_DELTA,Test Hessen
+2678,HE_Schulung_LFSRotenburg-2678-,KEIN_DELTA,Test Hessen
+2679,HE_Schulung_BadHomburg-2679-,KEIN_DELTA,Test Hessen
+2680,HE_Schulung_Darmstadt-2680-,KEIN_DELTA,Test Hessen
+2681,HE_Schulung_VFHS_Rotenburg-2681-,KEIN_DELTA,Test Hessen
+2682,HE_Schulung_Bensheim-2682-,KEIN_DELTA,Test Hessen
+2683,HE_Schulung_Frankfurt_III-2683-,KEIN_DELTA,Test Hessen
+2684,HE_Schulung_Frankfurt_II-2684-,KEIN_DELTA,Test Hessen
+2685,HE_Schulung_Groß-Gerau-2685-,KEIN_DELTA,Test Hessen
+2686,HE_Schulung_Hanau-2686-,KEIN_DELTA,Test Hessen
+2687,HE_Schulung_Hofheim_am_Taunus-2687-,KEIN_DELTA,Test Hessen
+2688,HE_Schulung_Langen-2688-,KEIN_DELTA,Test Hessen
+2689,HE_Schulung_Gießen-2689-,KEIN_DELTA,Test Hessen
+2690,HE_Schulung_OFD-2690-,KEIN_DELTA,Test Hessen
+2692,HE_Schulung_Wetzlar-2692-,KEIN_DELTA,Test Hessen
+2693,HE_Schulung_Kassel_I-2693-,KEIN_DELTA,Test Hessen
+2694,HE_Schulung_Kassel_II_Hofgeismar-2694-,KEIN_DELTA,Test Hessen
+2695,HE_Schulung_Fulda-2695-,KEIN_DELTA,Test Hessen
+2697,HE_Schulung_Wiesbaden_II-2697-,KEIN_DELTA,Test Hessen
+2698,HE_Schulung_Offenbach_I-2698-,KEIN_DELTA,Test Hessen
+2749,Rheinland-PfalzTestfinanzamtMVS,KEIN_DELTA,Test Rheinland-Pfalz
+2795,Rheinland-PfalzTestfinanzamtRP-795,KEIN_DELTA,Test Rheinland-Pfalz
+2796,Rheinland-PfalzTestfinanzamtRP-796,KEIN_DELTA,Test Rheinland-Pfalz
+2797,Rheinland-PfalzTestfinanzamtRP-797,KEIN_DELTA,Test Rheinland-Pfalz
+2798,Rheinland-PfalzTestfinanzamtRP-798,KEIN_DELTA,Test Rheinland-Pfalz
+2799,Rheinland-PfalzTestfinanzamtRP-799,KEIN_DELTA,Test Rheinland-Pfalz
+2866,SchulungsfinanzamtBildungszentrumLudwigsburg-2866-,KEIN_DELTA,Test Baden-Württemberg
+2867,SchulungsfinanzamtFachhochschuleLudwigsburg-2867-,KEIN_DELTA,Test Baden-Württemberg
+2868,SchulungsfinanzamtFachhochschuleLudwigsburg-2868-,KEIN_DELTA,Test Baden-Württemberg
+2872,SchulungsfinanzamtBildungszentrumSchwäbischGmünd-2872-,KEIN_DELTA,Test Baden-Württemberg
+2873,SchulungsfinanzamtBildungszentrumSchwäbischGmünd-2873-,KEIN_DELTA,Test Baden-Württemberg
+2875,SchulungsfinanzamtBildungszentrumSchwäbischGmünd-2875-,KEIN_DELTA,Test Baden-Württemberg
+3093,UNIFA-Schul-FATFACottbus,KEIN_DELTA,Test Brandenburg
+3094,UNIFA-Test-FATFACottbus,KEIN_DELTA,Test Brandenburg
+3096,FinanzamtFachhochschule(Brandenburg),KEIN_DELTA,Test Brandenburg
+3097,Schul-FAld.Brandenburg,KEIN_DELTA,Test Brandenburg
+3098,Test-FATFACottbus,KEIN_DELTA,Test Brandenburg
+3196,TestfinanzamtSachsen-Anhalt-3196-,KEIN_DELTA,Test Sachsen-Anhalt
+3198,TestfinanzamtSachsen-Anhalt-3198-,KEIN_DELTA,Test Sachsen-Anhalt
+3246,SchulungsfinanzamtABZ/FHSVSachsen(3246),KEIN_DELTA,Test Sachsen
+3247,TestfinanzamtLSFSachsen(3247),KEIN_DELTA,Test Sachsen
+3248,TestfinanzamtLRZSSachsen(3248),KEIN_DELTA,Test Sachsen
+3249,ReferenzfinanzamtLRZSSachsen(3249),KEIN_DELTA,Test Sachsen
+4091,TestfinanzamtBremen(MATUHB),KEIN_DELTA,Test Mecklenburg-Vorpommern
+4092,TestfinanzamtHamburg(MATUHH),KEIN_DELTA,Test Mecklenburg-Vorpommern
+4093,TestfinanzamtNiedersachsen(MATUNI),KEIN_DELTA,Test Mecklenburg-Vorpommern
+4094,TestfinanzamtSachsen-Anhalt(MATUST),KEIN_DELTA,Test Mecklenburg-Vorpommern
+4097,TestfinanzamtMecklenburg-Vorpommern(Landesfinanzschule),KEIN_DELTA,Test Mecklenburg-Vorpommern
+4098,TestfinanzamtMecklenburg-Vorpommern(MATUMV),KEIN_DELTA,Test Mecklenburg-Vorpommern
+4099,TestfinanzamtSchleswig-Holstein(MATUSH),KEIN_DELTA,Test Mecklenburg-Vorpommern
+4196,SchulungsfinanzamtBildungszentrumGotha-4196-,KEIN_DELTA,Test Thüringen
+4197,Testfinanzamt2Thüringen-4197-,KEIN_DELTA,Test Thüringen
+4198,TestfinanzamtThüringen-4198-,KEIN_DELTA,Test Thüringen
+5192,TestfinanzamtNordrhein-Westfalen-5192-,KEIN_DELTA,Test Nordrhein-Westfalen (51)
+5193,TestfinanzamtNordrhein-Westfalen-5193-,KEIN_DELTA,Test Nordrhein-Westfalen (51)
+5194,TestfinanzamtNordrhein-Westfalen-5194-,KEIN_DELTA,Test Nordrhein-Westfalen (51)
+5195,TestfinanzamtNordrhein-Westfalen-5195-,KEIN_DELTA,Test Nordrhein-Westfalen (51)
+5196,TestfinanzamtNordrhein-Westfalen-5196-,KEIN_DELTA,Test Nordrhein-Westfalen (51)
+5197,TestfinanzamtNordrhein-Westfalen-5197-,KEIN_DELTA,Test Nordrhein-Westfalen (51)
+5198,TestfinanzamtNordrhein-Westfalen-5198-,KEIN_DELTA,Test Nordrhein-Westfalen (51)
+5199,TestfinanzamtNordrhein-Westfalen-5199-,KEIN_DELTA,Test Nordrhein-Westfalen (51)
+5400,TestfinanzamtNordrhein-Westfalen-5400-,KEIN_DELTA,Test Nordrhein-Westfalen (54)
+5401,TestfinanzamtNordrhein-Westfalen-5401-,KEIN_DELTA,Test Nordrhein-Westfalen (54)
+5402,TestfinanzamtNordrhein-Westfalen-5402-,KEIN_DELTA,Test Nordrhein-Westfalen (54)
+5403,TestfinanzamtNordrhein-Westfalen-5403-,KEIN_DELTA,Test Nordrhein-Westfalen (54)
+5404,TestfinanzamtNordrhein-Westfalen-5404-,KEIN_DELTA,Test Nordrhein-Westfalen (54)
+5405,TestfinanzamtNordrhein-Westfalen-5405-,KEIN_DELTA,Test Nordrhein-Westfalen (54)
+5406,TestfinanzamtNordrhein-Westfalen-5406-,KEIN_DELTA,Test Nordrhein-Westfalen (54)
+5407,TestfinanzamtNordrhein-Westfalen-5407-,KEIN_DELTA,Test Nordrhein-Westfalen (54)
+5408,TestfinanzamtNordrhein-Westfalen-5408-,KEIN_DELTA,Test Nordrhein-Westfalen (54)
+5409,TestfinanzamtNordrhein-Westfalen-5409-,KEIN_DELTA,Test Nordrhein-Westfalen (54)
+5410,TestfinanzamtNordrhein-Westfalen-5410-,KEIN_DELTA,Test Nordrhein-Westfalen (54)
+5411,TestfinanzamtNordrhein-Westfalen-5411-,KEIN_DELTA,Test Nordrhein-Westfalen (54)
+5412,TestfinanzamtNordrhein-Westfalen-5412-,KEIN_DELTA,Test Nordrhein-Westfalen (54)
+5413,TestfinanzamtNordrhein-Westfalen-5413-,KEIN_DELTA,Test Nordrhein-Westfalen (54)
+5414,TestfinanzamtNordrhein-Westfalen-5414-,KEIN_DELTA,Test Nordrhein-Westfalen (54)
+5415,TestfinanzamtNordrhein-Westfalen-5415-,KEIN_DELTA,Test Nordrhein-Westfalen (54)
+5416,TestfinanzamtNordrhein-Westfalen-5416-,KEIN_DELTA,Test Nordrhein-Westfalen (54)
+5417,TestfinanzamtNordrhein-Westfalen-5417-,KEIN_DELTA,Test Nordrhein-Westfalen (54)
+5418,TestfinanzamtNordrhein-Westfalen-5418-,KEIN_DELTA,Test Nordrhein-Westfalen (54)
+5419,TestfinanzamtNordrhein-Westfalen-5419-,KEIN_DELTA,Test Nordrhein-Westfalen (54)
+5420,TestfinanzamtNordrhein-Westfalen-5420-,KEIN_DELTA,Test Nordrhein-Westfalen (54)
+5421,TestfinanzamtNordrhein-Westfalen-5421-,KEIN_DELTA,Test Nordrhein-Westfalen (54)
+5422,TestfinanzamtNordrhein-Westfalen-5422-,KEIN_DELTA,Test Nordrhein-Westfalen (54)
+5423,TestfinanzamtNordrhein-Westfalen-5423-,KEIN_DELTA,Test Nordrhein-Westfalen (54)
+5424,TestfinanzamtNordrhein-Westfalen-5424-,KEIN_DELTA,Test Nordrhein-Westfalen (54)
+5500,TestfinanzamtNordrhein-Westfalen-5500-,KEIN_DELTA,Test Nordrhein-Westfalen (55)
+5501,TestfinanzamtNordrhein-Westfalen-5501-,KEIN_DELTA,Test Nordrhein-Westfalen (55)
+5502,TestfinanzamtNordrhein-Westfalen-5502-,KEIN_DELTA,Test Nordrhein-Westfalen (55)
+5503,TestfinanzamtNordrhein-Westfalen-5503-,KEIN_DELTA,Test Nordrhein-Westfalen (55)
+5504,TestfinanzamtNordrhein-Westfalen-5504-,KEIN_DELTA,Test Nordrhein-Westfalen (55)
+5505,TestfinanzamtNordrhein-Westfalen-5505-,KEIN_DELTA,Test Nordrhein-Westfalen (55)
+5506,TestfinanzamtNordrhein-Westfalen-5506-,KEIN_DELTA,Test Nordrhein-Westfalen (55)
+5507,TestfinanzamtNordrhein-Westfalen-5507-,KEIN_DELTA,Test Nordrhein-Westfalen (55)
+5508,TestfinanzamtNordrhein-Westfalen-5508-,KEIN_DELTA,Test Nordrhein-Westfalen (55)
+5509,TestfinanzamtNordrhein-Westfalen-5509-,KEIN_DELTA,Test Nordrhein-Westfalen (55)
+5510,TestfinanzamtNordrhein-Westfalen-5510-,KEIN_DELTA,Test Nordrhein-Westfalen (55)
+5511,TestfinanzamtNordrhein-Westfalen-5511-,KEIN_DELTA,Test Nordrhein-Westfalen (55)
+5512,TestfinanzamtNordrhein-Westfalen-5512-,KEIN_DELTA,Test Nordrhein-Westfalen (55)
+5513,TestfinanzamtNordrhein-Westfalen-5513-,KEIN_DELTA,Test Nordrhein-Westfalen (55)
+5514,TestfinanzamtNordrhein-Westfalen-5514-,KEIN_DELTA,Test Nordrhein-Westfalen (55)
+5515,TestfinanzamtNordrhein-Westfalen-5515-,KEIN_DELTA,Test Nordrhein-Westfalen (55)
+5516,TestfinanzamtNordrhein-Westfalen-5516-,KEIN_DELTA,Test Nordrhein-Westfalen (55)
+5517,TestfinanzamtNordrhein-Westfalen-5517-,KEIN_DELTA,Test Nordrhein-Westfalen (55)
+5518,TestfinanzamtNordrhein-Westfalen-5518-,KEIN_DELTA,Test Nordrhein-Westfalen (55)
+5519,TestfinanzamtNordrhein-Westfalen-5519-,KEIN_DELTA,Test Nordrhein-Westfalen (55)
+5600,TestfinanzamtNordrhein-Westfalen-5600-,KEIN_DELTA,Test Nordrhein-Westfalen (56)
+5601,TestfinanzamtNordrhein-Westfalen-5601-,KEIN_DELTA,Test Nordrhein-Westfalen (56)
+5602,TestfinanzamtNordrhein-Westfalen-5602-,KEIN_DELTA,Test Nordrhein-Westfalen (56)
+5603,TestfinanzamtNordrhein-Westfalen-5603-,KEIN_DELTA,Test Nordrhein-Westfalen (56)
+5604,TestfinanzamtNordrhein-Westfalen-5604-,KEIN_DELTA,Test Nordrhein-Westfalen (56)
+5605,TestfinanzamtNordrhein-Westfalen-5605-,KEIN_DELTA,Test Nordrhein-Westfalen (56)
+5606,TestfinanzamtNordrhein-Westfalen-5606-,KEIN_DELTA,Test Nordrhein-Westfalen (56)
+5607,TestfinanzamtNordrhein-Westfalen-5607-,KEIN_DELTA,Test Nordrhein-Westfalen (56)
+5608,TestfinanzamtNordrhein-Westfalen-5608-,KEIN_DELTA,Test Nordrhein-Westfalen (56)
+5609,TestfinanzamtNordrhein-Westfalen-5609-,KEIN_DELTA,Test Nordrhein-Westfalen (56)
+5610,TestfinanzamtNordrhein-Westfalen-5610-,KEIN_DELTA,Test Nordrhein-Westfalen (56)
+5611,TestfinanzamtNordrhein-Westfalen-5611-,KEIN_DELTA,Test Nordrhein-Westfalen (56)
+5612,TestfinanzamtNordrhein-Westfalen-5612-,KEIN_DELTA,Test Nordrhein-Westfalen (56)
+5613,TestfinanzamtNordrhein-Westfalen-5613-,KEIN_DELTA,Test Nordrhein-Westfalen (56)
+5614,TestfinanzamtNordrhein-Westfalen-5614-,KEIN_DELTA,Test Nordrhein-Westfalen (56)
+5615,TestfinanzamtNordrhein-Westfalen-5615-,KEIN_DELTA,Test Nordrhein-Westfalen (56)
+5616,TestfinanzamtNordrhein-Westfalen-5616-,KEIN_DELTA,Test Nordrhein-Westfalen (56)
+5617,TestfinanzamtNordrhein-Westfalen-5617-,KEIN_DELTA,Test Nordrhein-Westfalen (56)
+5618,TestfinanzamtNordrhein-Westfalen-5618-,KEIN_DELTA,Test Nordrhein-Westfalen (56)
+5619,TestfinanzamtNordrhein-Westfalen-5619-,KEIN_DELTA,Test Nordrhein-Westfalen (56)
+5620,TestfinanzamtNordrhein-Westfalen-5620-,KEIN_DELTA,Test Nordrhein-Westfalen (56)
+5621,TestfinanzamtNordrhein-Westfalen-5621-,KEIN_DELTA,Test Nordrhein-Westfalen (56)
+5622,TestfinanzamtNordrhein-Westfalen-5622-,KEIN_DELTA,Test Nordrhein-Westfalen (56)
+5623,TestfinanzamtNordrhein-Westfalen-5623-,KEIN_DELTA,Test Nordrhein-Westfalen (56)
+5624,TestfinanzamtNordrhein-Westfalen-5624-,KEIN_DELTA,Test Nordrhein-Westfalen (56)
+9172,SchulungsfinanzamtDeggendorf,KEIN_DELTA,Test Bayern (91)
+9173,SchulungsfinanzamtIngolstadt,KEIN_DELTA,Test Bayern (91)
+9179,SchulungsfinanzamtKempten,KEIN_DELTA,Test Bayern (91)
+9180,SchulungsfinanzamtMünchen(MünchenIIundZFA),KEIN_DELTA,Test Bayern (91)
+9186,SchulungsfinanzamtRosenheim,KEIN_DELTA,Test Bayern (91)
+9197,TestfinanzamtBAY-BFHHerrsching,KEIN_DELTA,Test Bayern (91)
+9198,TestfinanzamtOF-BereichMünchen,KEIN_DELTA,Test Bayern (91)
+9199,SchulungsfinanzamtBAY-BFHHerrsching,KEIN_DELTA,Test Bayern (91)
+9272,FinanzamtSULFSBayernAnsbach,KEIN_DELTA,Test Bayern (92)
+9273,FinanzamtSUAusbildungAbAg,KEIN_DELTA,Test Bayern (92)
+9274,FinanzamtSULaufendeFortbildung,KEIN_DELTA,Test Bayern (92)
+9275,FinanzamtSUFortbildungneueEDV-Verf.,KEIN_DELTA,Test Bayern (92)
+9276,FinanzamtSULFSAnsbachPrüfung,KEIN_DELTA,Test Bayern (92)
+9277,FinanzamtSU277LFSBayernAnsbach2,KEIN_DELTA,Test Bayern (92)
+9278,FinanzamtSU278LFSAnsbachPrüfung2,KEIN_DELTA,Test Bayern (92)
+9279,FinanzamtSU279FortbildungBayernBIENE,KEIN_DELTA,Test Bayern (92)
+9280,FinanzamtSU280HföDHerrsching,KEIN_DELTA,Test Bayern (92)
+9282,FinanzamtLFSBayerninAnsbach,KEIN_DELTA,Test Bayern (92)
+9283,TestfinanzamtOFDNbg.-9283-,KEIN_DELTA,Test Bayern (92)
+9296,TestfinanzamtOFDNbg.-9296-,KEIN_DELTA,Test Bayern (92)
+9297,TestfinanzamtLfStNbg.-9297-,KEIN_DELTA,Test Bayern (92)
+9299,FinanzamtTest-FAOFDNbg.,KEIN_DELTA,Test Bayern (92)

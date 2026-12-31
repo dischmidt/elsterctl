@@ -1,0 +1,562 @@
+finanzamtsnummer,finanzamtsname,aenderung,bereich
+1010,Saarlouis,KEIN_DELTA,Saarland
+1020,Merzig,KEIN_DELTA,Saarland
+1030,Neunkirchen,KEIN_DELTA,Saarland
+1040,SaarbrückenI,KEIN_DELTA,Saarland
+1055,SaarbrückenII,KEIN_DELTA,Saarland
+1060,St.Wendel,KEIN_DELTA,Saarland
+1075,Homburg,KEIN_DELTA,Saarland
+1085,Homburg-Außenst.St.Ingbert,KEIN_DELTA,Saarland
+1113,Charlottenburg,KEIN_DELTA,Berlin
+1114,Friedrichshain-Kreuzberg,KEIN_DELTA,Berlin
+1115,BerlinInternational,KEIN_DELTA,Berlin
+1116,Neukölln,KEIN_DELTA,Berlin
+1117,Reinickendorf,KEIN_DELTA,Berlin
+1118,Schöneberg,KEIN_DELTA,Berlin
+1119,Spandau,KEIN_DELTA,Berlin
+1120,Steglitz,KEIN_DELTA,Berlin
+1121,Tempelhof,KEIN_DELTA,Berlin
+1123,Wedding,KEIN_DELTA,Berlin
+1124,Wilmersdorf,KEIN_DELTA,Berlin
+1125,Zehlendorf,KEIN_DELTA,Berlin
+1127,fürKörperschaftenI,KEIN_DELTA,Berlin
+1129,fürKörperschaftenIII,KEIN_DELTA,Berlin
+1130,fürKörperschaftenIV,KEIN_DELTA,Berlin
+1131,PrenzlauerBerg,KEIN_DELTA,Berlin
+1132,Lichtenberg,KEIN_DELTA,Berlin
+1133,Marzahn-Hellersdorf,KEIN_DELTA,Berlin
+1134,Mitte/Tiergarten,KEIN_DELTA,Berlin
+1135,Pankow/Weißensee,KEIN_DELTA,Berlin
+1136,Treptow-Köpenick,KEIN_DELTA,Berlin
+1137,fürKörperschaftenII,KEIN_DELTA,Berlin
+1138,fürFahndungundStrafsachenBerlin,KEIN_DELTA,Berlin
+2111,BadSegeberg,KEIN_DELTA,Schleswig-Holstein
+2113,Elmshorn,KEIN_DELTA,Schleswig-Holstein
+2115,Flensburg,KEIN_DELTA,Schleswig-Holstein
+2116,Dithmarschen,KEIN_DELTA,Schleswig-Holstein
+2117,Nordfriesland,KEIN_DELTA,Schleswig-Holstein
+2118,Itzehoe,KEIN_DELTA,Schleswig-Holstein
+2120,Kiel,KEIN_DELTA,Schleswig-Holstein
+2122,Lübeck,KEIN_DELTA,Schleswig-Holstein
+2124,Neumünster,KEIN_DELTA,Schleswig-Holstein
+2125,Ostholstein,KEIN_DELTA,Schleswig-Holstein
+2126,Plön,KEIN_DELTA,Schleswig-Holstein
+2127,Ratzeburg,KEIN_DELTA,Schleswig-Holstein
+2128,Rendsburg,KEIN_DELTA,Schleswig-Holstein
+2129,Eckernförde-Schleswig,KEIN_DELTA,Schleswig-Holstein
+2130,Stormarn,KEIN_DELTA,Schleswig-Holstein
+2131,Pinneberg,KEIN_DELTA,Schleswig-Holstein
+2137,ZentralePrüfungsdienste,KEIN_DELTA,Schleswig-Holstein
+2171,BadSegebergBewertungfürGrundsteuer71,KEIN_DELTA,Schleswig-Holstein
+2172,Eckernförde-SchleswigBewertungfürGrundsteuer72,KEIN_DELTA,Schleswig-Holstein
+2173,ElmshornBewertungfürGrundsteuer73,KEIN_DELTA,Schleswig-Holstein
+2175,FlensburgBewertungfürGrundsteuer75,KEIN_DELTA,Schleswig-Holstein
+2176,DithmarschenBewertungfürGrundsteuer76,KEIN_DELTA,Schleswig-Holstein
+2177,NordfrieslandBewertungfürGrundsteuer77,KEIN_DELTA,Schleswig-Holstein
+2178,ItzehoeBewertungfürGrundsteuer78,KEIN_DELTA,Schleswig-Holstein
+2179,KielBewertungfürGrundsteuer79,KEIN_DELTA,Schleswig-Holstein
+2180,KielBewertungfürGrundsteuer80,KEIN_DELTA,Schleswig-Holstein
+2181,NordfrieslandBewertungfürGrundsteuer81,KEIN_DELTA,Schleswig-Holstein
+2182,LübeckBewertungfürGrundsteuer82,KEIN_DELTA,Schleswig-Holstein
+2183,DithmarschenBewertungfürGrundsteuer83,KEIN_DELTA,Schleswig-Holstein
+2184,NeumünsterBewertungfürGrundsteuer84,KEIN_DELTA,Schleswig-Holstein
+2185,OstholsteinBewertungfürGrundsteuer85,KEIN_DELTA,Schleswig-Holstein
+2186,PlönBewertungfürGrundsteuer86,KEIN_DELTA,Schleswig-Holstein
+2187,RatzeburgBewertungfürGrundsteuer87,KEIN_DELTA,Schleswig-Holstein
+2188,RendsburgBewertungfürGrundsteuer88,KEIN_DELTA,Schleswig-Holstein
+2189,Eckernförde-SchleswigBewertungfürGrundsteuer89,KEIN_DELTA,Schleswig-Holstein
+2190,StormarnBewertungfürGrundsteuer90,KEIN_DELTA,Schleswig-Holstein
+2191,PinnebergBewertungfürGrundsteuer91,KEIN_DELTA,Schleswig-Holstein
+2210,HamburgfürVerkehrst.undGrundbesitz(10),KEIN_DELTA,Hamburg
+2216,HamburgfürVerkehrst.undGrundbesitz(16),KEIN_DELTA,Hamburg
+2217,Hamburg-Nord(17),KEIN_DELTA,Hamburg
+2220,HamburgfürVerkehrst.undGrundbesitz(20),KEIN_DELTA,Hamburg
+2227,HamburgfürGroßunternehmeninHamburg,KEIN_DELTA,Hamburg
+2228,HamburgfürPrüfungsd.undStrafsachen,KEIN_DELTA,Hamburg
+2235,HamburgfürVerkehrst.undGrundbesitz(35),KEIN_DELTA,Hamburg
+2241,Hamburg-Altona,KEIN_DELTA,Hamburg
+2242,Hamburg-AmTierpark,KEIN_DELTA,Hamburg
+2243,Hamburg-Barmbek-Uhlenhorst,KEIN_DELTA,Hamburg
+2244,Hamburg-Ost(44),KEIN_DELTA,Hamburg
+2245,Hamburg-Eimsbüttel,KEIN_DELTA,Hamburg
+2246,Hamburg-Hansa,KEIN_DELTA,Hamburg
+2247,Hamburg-Harburg,KEIN_DELTA,Hamburg
+2248,Hamburg-Mitte,KEIN_DELTA,Hamburg
+2249,Hamburg-Nord(49),KEIN_DELTA,Hamburg
+2250,Hamburg-Oberalster,KEIN_DELTA,Hamburg
+2251,Hamburg-Ost(51),KEIN_DELTA,Hamburg
+2313,Braunschweig-Helmstedt,KEIN_DELTA,Niedersachsen
+2314,Braunschweig-Wilhelmstraße,KEIN_DELTA,Niedersachsen
+2315,BuchholzinderNordheide,KEIN_DELTA,Niedersachsen
+2316,Burgdorf,KEIN_DELTA,Niedersachsen
+2317,Celle,KEIN_DELTA,Niedersachsen
+2318,Cuxhaven,KEIN_DELTA,Niedersachsen
+2319,Gifhorn,KEIN_DELTA,Niedersachsen
+2320,Göttingen,KEIN_DELTA,Niedersachsen
+2321,Goslar-BadGandersheim,KEIN_DELTA,Niedersachsen
+2322,Hameln-Holzminden,KEIN_DELTA,Niedersachsen
+2323,Hannover-LandI,KEIN_DELTA,Niedersachsen
+2324,Hannover-Mitte,KEIN_DELTA,Niedersachsen
+2325,Hannover-Nord,KEIN_DELTA,Niedersachsen
+2326,Hannover-Süd,KEIN_DELTA,Niedersachsen
+2327,Hannover-LandII,KEIN_DELTA,Niedersachsen
+2328,Helmstedt,KEIN_DELTA,Niedersachsen
+2330,Hildesheim-Alfeld,KEIN_DELTA,Niedersachsen
+2331,Holzminden,KEIN_DELTA,Niedersachsen
+2333,Lüneburg,KEIN_DELTA,Niedersachsen
+2334,Nienburg/Weser,KEIN_DELTA,Niedersachsen
+2335,Northeim-HerzbergamHarz,KEIN_DELTA,Niedersachsen
+2336,Osterholz-Scharmbeck,KEIN_DELTA,Niedersachsen
+2338,Peine,KEIN_DELTA,Niedersachsen
+2340,Rotenburg(Wümme),KEIN_DELTA,Niedersachsen
+2341,Soltau,KEIN_DELTA,Niedersachsen
+2343,Stade,KEIN_DELTA,Niedersachsen
+2344,Stadthagen,KEIN_DELTA,Niedersachsen
+2345,Sulingen,KEIN_DELTA,Niedersachsen
+2346,Syke,KEIN_DELTA,Niedersachsen
+2347,Uelzen-Lüchow,KEIN_DELTA,Niedersachsen
+2348,Verden(Aller),KEIN_DELTA,Niedersachsen
+2349,Wesermünde,KEIN_DELTA,Niedersachsen
+2350,Winsen(Luhe),KEIN_DELTA,Niedersachsen
+2351,Wolfenbüttel,KEIN_DELTA,Niedersachsen
+2352,Zeven,KEIN_DELTA,Niedersachsen
+2353,Papenburg,KEIN_DELTA,Niedersachsen
+2354,Aurich-Wittmund,KEIN_DELTA,Niedersachsen
+2355,BadBentheim,KEIN_DELTA,Niedersachsen
+2356,Cloppenburg,KEIN_DELTA,Niedersachsen
+2357,Delmenhorst,KEIN_DELTA,Niedersachsen
+2358,Emden-Norden,KEIN_DELTA,Niedersachsen
+2360,Leer(Ostfriesland),KEIN_DELTA,Niedersachsen
+2361,Lingen(Ems),KEIN_DELTA,Niedersachsen
+2363,Nordenham,KEIN_DELTA,Niedersachsen
+2364,Oldenburg(Oldb),KEIN_DELTA,Niedersachsen
+2365,Osnabrück-Land,KEIN_DELTA,Niedersachsen
+2366,Osnabrück-Stadt,KEIN_DELTA,Niedersachsen
+2367,Quakenbrück,KEIN_DELTA,Niedersachsen
+2368,Vechta,KEIN_DELTA,Niedersachsen
+2369,Westerstede,KEIN_DELTA,Niedersachsen
+2370,Wilhelmshaven,KEIN_DELTA,Niedersachsen
+2390,fürFahndungundStrafsachenBraunschweig,KEIN_DELTA,Niedersachsen
+2391,HannoverfürFahndungundStrafsachen,KEIN_DELTA,Niedersachsen
+2392,LüneburgfürFahndungundStrafsachen,KEIN_DELTA,Niedersachsen
+2393,OldenburgfürFahndungundStrafsachen,KEIN_DELTA,Niedersachsen
+2457,BremerhavenBewertungBremen,KEIN_DELTA,Bremen
+2460,Bremen,KEIN_DELTA,Bremen
+2475,Bremerhaven,KEIN_DELTA,Bremen
+2477,BremerhavenBewertung,KEIN_DELTA,Bremen
+2601,Alsfeld-LauterbachVerwaltungsstelleAlsfeld,KEIN_DELTA,Hessen
+2602,Hersfeld-Rotenburg,KEIN_DELTA,Hessen
+2603,BadHomburgvorderHöhe,KEIN_DELTA,Hessen
+2604,Rheingau-Taunus,KEIN_DELTA,Hessen
+2605,Bensheim,KEIN_DELTA,Hessen
+2606,Marburg-BiedenkopfVerwaltungsstelleBiedenkopf,KEIN_DELTA,Hessen
+2607,Darmstadt,KEIN_DELTA,Hessen
+2608,Dieburg,KEIN_DELTA,Hessen
+2609,Dillenburg,KEIN_DELTA,Hessen
+2610,Werra-MeißnerVerwaltungsstelleEschwege,KEIN_DELTA,Hessen
+2611,Korbach-FrankenbergVerwaltungsstelleFrankenberg,KEIN_DELTA,Hessen
+2614,FrankfurtamMain(014),KEIN_DELTA,Hessen
+2616,Friedberg(Hessen),KEIN_DELTA,Hessen
+2618,Fulda,KEIN_DELTA,Hessen
+2619,Gelnhausen,KEIN_DELTA,Hessen
+2620,Gießen,KEIN_DELTA,Hessen
+2621,Groß-Gerau,KEIN_DELTA,Hessen
+2622,Hanau,KEIN_DELTA,Hessen
+2623,Kassel(023),KEIN_DELTA,Hessen
+2624,Schwalm-EderVerwaltungsstelleFritzlar,KEIN_DELTA,Hessen
+2625,Kassel(025),KEIN_DELTA,Hessen
+2626,Kassel(026),KEIN_DELTA,Hessen
+2627,Korbach-FrankenbergVerwaltungsstelleKorbach,KEIN_DELTA,Hessen
+2628,Langen,KEIN_DELTA,Hessen
+2629,Alsfeld-LauterbachVerwaltungsstelleLauterbach,KEIN_DELTA,Hessen
+2630,Limburg-Weilburg,KEIN_DELTA,Hessen
+2631,Marburg-BiedenkopfVerwaltungsstelleMarburg,KEIN_DELTA,Hessen
+2632,Schwalm-EderVerwaltungsstelleMelsungen,KEIN_DELTA,Hessen
+2633,Michelstadt,KEIN_DELTA,Hessen
+2634,Nidda,KEIN_DELTA,Hessen
+2636,Hersfeld-Rotenburg(Grundstücksbewertung),KEIN_DELTA,Hessen
+2637,Rheingau-Taunus(Grundstücksbewertung),KEIN_DELTA,Hessen
+2638,Limburg-Weilburg(Grundstücksbewertung),KEIN_DELTA,Hessen
+2639,Wetzlar,KEIN_DELTA,Hessen
+2640,Wiesbaden(040),KEIN_DELTA,Hessen
+2641,Werra-MeißnerVerwaltungsstelleWitzenhausen,KEIN_DELTA,Hessen
+2642,Schwalm-EderVerwaltungsstelleSchwalmstadt,KEIN_DELTA,Hessen
+2644,OffenbachamMain(044),KEIN_DELTA,Hessen
+2645,FrankfurtamMain(045),KEIN_DELTA,Hessen
+2646,HofheimamTaunus,KEIN_DELTA,Hessen
+2701,BadNeuenahr-Ahrweiler,KEIN_DELTA,Rheinland-Pfalz
+2702,Altenkirchen-Hachenburg,KEIN_DELTA,Rheinland-Pfalz
+2706,BadKreuznach,KEIN_DELTA,Rheinland-Pfalz
+2708,Bingen-Alzey,KEIN_DELTA,Rheinland-Pfalz
+2709,Idar-Oberstein,KEIN_DELTA,Rheinland-Pfalz
+2710,Bitburg-Prüm,KEIN_DELTA,Rheinland-Pfalz
+2719,Kaiserslautern,KEIN_DELTA,Rheinland-Pfalz
+2722,Koblenz,KEIN_DELTA,Rheinland-Pfalz
+2723,Kusel-Landstuhl,KEIN_DELTA,Rheinland-Pfalz
+2724,Landau,KEIN_DELTA,Rheinland-Pfalz
+2726,Mainz,KEIN_DELTA,Rheinland-Pfalz
+2727,Ludwigshafen,KEIN_DELTA,Rheinland-Pfalz
+2729,Mayen,KEIN_DELTA,Rheinland-Pfalz
+2730,Montabaur-Diez,KEIN_DELTA,Rheinland-Pfalz
+2731,Neustadt,KEIN_DELTA,Rheinland-Pfalz
+2732,Neuwied,KEIN_DELTA,Rheinland-Pfalz
+2734,Kusel-LandstuhlfürErb/Schenk.St.Saarland,KEIN_DELTA,Rheinland-Pfalz
+2735,Pirmasens,KEIN_DELTA,Rheinland-Pfalz
+2740,Simmern-Zell,KEIN_DELTA,Rheinland-Pfalz
+2741,Speyer-Germersheim,KEIN_DELTA,Rheinland-Pfalz
+2742,Trier,KEIN_DELTA,Rheinland-Pfalz
+2743,Wittlich,KEIN_DELTA,Rheinland-Pfalz
+2744,Worms-Kirchheimbolanden,KEIN_DELTA,Rheinland-Pfalz
+2801,Offenburg-01-(vormalsAStAchern),KEIN_DELTA,Baden-Württemberg
+2804,Villingen-SchwenningenAußenstelleDonaueschingen,KEIN_DELTA,Baden-Württemberg
+2805,Emmendingen,KEIN_DELTA,Baden-Württemberg
+2806,Freiburg-Stadt,KEIN_DELTA,Baden-Württemberg
+2807,Freiburg-Land,KEIN_DELTA,Baden-Württemberg
+2808,OffenburgAußenstelleKehl,KEIN_DELTA,Baden-Württemberg
+2809,Konstanz,KEIN_DELTA,Baden-Württemberg
+2810,Lahr,KEIN_DELTA,Baden-Württemberg
+2811,Lörrach,KEIN_DELTA,Baden-Württemberg
+2812,Müllheim,KEIN_DELTA,Baden-Württemberg
+2813,Freiburg-LandAußenstelleTitisee-Neustadt,KEIN_DELTA,Baden-Württemberg
+2814,Offenburg-14-,KEIN_DELTA,Baden-Württemberg
+2815,RottweilAußenstelleOberndorf,KEIN_DELTA,Baden-Württemberg
+2816,Waldshut-TiengenAußenstelleBadSäckingen,KEIN_DELTA,Baden-Württemberg
+2818,Singen,KEIN_DELTA,Baden-Württemberg
+2819,Rottweil,KEIN_DELTA,Baden-Württemberg
+2820,Waldshut-Tiengen,KEIN_DELTA,Baden-Württemberg
+2821,Tuttlingen,KEIN_DELTA,Baden-Württemberg
+2822,Villingen-Schwenningen,KEIN_DELTA,Baden-Württemberg
+2823,OffenburgAußenstelleWolfach,KEIN_DELTA,Baden-Württemberg
+2830,Bruchsal,KEIN_DELTA,Baden-Württemberg
+2831,Ettlingen,KEIN_DELTA,Baden-Württemberg
+2832,Heidelberg,KEIN_DELTA,Baden-Württemberg
+2833,Baden-Baden,KEIN_DELTA,Baden-Württemberg
+2834,Karlsruhe-Durlach,KEIN_DELTA,Baden-Württemberg
+2835,Karlsruhe-Stadt,KEIN_DELTA,Baden-Württemberg
+2836,Baden-BadenAußenstelleBühl,KEIN_DELTA,Baden-Württemberg
+2837,Mannheim-Neckarstadt,KEIN_DELTA,Baden-Württemberg
+2838,Mannheim-Stadt,KEIN_DELTA,Baden-Württemberg
+2839,Rastatt,KEIN_DELTA,Baden-Württemberg
+2840,Mosbach,KEIN_DELTA,Baden-Württemberg
+2841,Pforzheim,KEIN_DELTA,Baden-Württemberg
+2842,Freudenstadt,KEIN_DELTA,Baden-Württemberg
+2843,Schwetzingen,KEIN_DELTA,Baden-Württemberg
+2844,Sinsheim,KEIN_DELTA,Baden-Württemberg
+2845,Calw,KEIN_DELTA,Baden-Württemberg
+2846,MosbachAußenstelleWalldürn,KEIN_DELTA,Baden-Württemberg
+2847,Weinheim,KEIN_DELTA,Baden-Württemberg
+2848,Mühlacker,KEIN_DELTA,Baden-Württemberg
+2849,PforzheimAußenstelleNeuenbürg,KEIN_DELTA,Baden-Württemberg
+2850,Aalen,KEIN_DELTA,Baden-Württemberg
+2851,Backnang,KEIN_DELTA,Baden-Württemberg
+2852,TauberbischofsheimAußenstelleBadMergentheim,KEIN_DELTA,Baden-Württemberg
+2853,Balingen,KEIN_DELTA,Baden-Württemberg
+2854,Biberach,KEIN_DELTA,Baden-Württemberg
+2855,Bietigheim-Bissingen,KEIN_DELTA,Baden-Württemberg
+2856,Böblingen,KEIN_DELTA,Baden-Württemberg
+2857,SchwäbischHallAußenstelleCrailsheim,KEIN_DELTA,Baden-Württemberg
+2858,Ehingen,KEIN_DELTA,Baden-Württemberg
+2859,Esslingen,KEIN_DELTA,Baden-Württemberg
+2861,Friedrichshafen,KEIN_DELTA,Baden-Württemberg
+2862,GöppingenAußenstelleGeislingen,KEIN_DELTA,Baden-Württemberg
+2863,Göppingen,KEIN_DELTA,Baden-Württemberg
+2864,Heidenheim,KEIN_DELTA,Baden-Württemberg
+2865,Heilbronn,KEIN_DELTA,Baden-Württemberg
+2869,NürtingenAußenstelleKirchheim,KEIN_DELTA,Baden-Württemberg
+2870,Leonberg,KEIN_DELTA,Baden-Württemberg
+2871,Ludwigsburg,KEIN_DELTA,Baden-Württemberg
+2874,Nürtingen,KEIN_DELTA,Baden-Württemberg
+2876,Öhringen,KEIN_DELTA,Baden-Württemberg
+2877,Ravensburg,KEIN_DELTA,Baden-Württemberg
+2878,Reutlingen,KEIN_DELTA,Baden-Württemberg
+2879,BiberachAußenstelleRiedlingen,KEIN_DELTA,Baden-Württemberg
+2880,Tauberbischofsheim,KEIN_DELTA,Baden-Württemberg
+2881,SigmaringenAußenstelleBadSaulgau,KEIN_DELTA,Baden-Württemberg
+2882,Schorndorf,KEIN_DELTA,Baden-Württemberg
+2883,SchwäbischGmünd,KEIN_DELTA,Baden-Württemberg
+2884,SchwäbischHall,KEIN_DELTA,Baden-Württemberg
+2885,Sigmaringen,KEIN_DELTA,Baden-Württemberg
+2886,Tübingen,KEIN_DELTA,Baden-Württemberg
+2887,Überlingen(Bodensee),KEIN_DELTA,Baden-Württemberg
+2888,Ulm,KEIN_DELTA,Baden-Württemberg
+2889,BadUrach,KEIN_DELTA,Baden-Württemberg
+2890,Waiblingen,KEIN_DELTA,Baden-Württemberg
+2891,Wangen,KEIN_DELTA,Baden-Württemberg
+2892,StuttgartIV,KEIN_DELTA,Baden-Württemberg
+2893,StuttgartI,KEIN_DELTA,Baden-Württemberg
+2895,StuttgartII,KEIN_DELTA,Baden-Württemberg
+2896,StuttgartZentralesKonzernprüfungsamt,KEIN_DELTA,Baden-Württemberg
+2897,StuttgartIII,KEIN_DELTA,Baden-Württemberg
+2899,Stuttgart-Körpersch.,KEIN_DELTA,Baden-Württemberg
+3046,Potsdam,KEIN_DELTA,Brandenburg
+3048,Brandenburg,KEIN_DELTA,Brandenburg
+3049,KönigsWusterhausen,KEIN_DELTA,Brandenburg
+3050,Luckenwalde,KEIN_DELTA,Brandenburg
+3051,Nauen,KEIN_DELTA,Brandenburg
+3052,Kyritz,KEIN_DELTA,Brandenburg
+3053,Oranienburg,KEIN_DELTA,Brandenburg
+3056,Cottbus,KEIN_DELTA,Brandenburg
+3057,Calau,KEIN_DELTA,Brandenburg
+3061,Frankfurt(Oder),KEIN_DELTA,Brandenburg
+3062,Angermünde,KEIN_DELTA,Brandenburg
+3064,Strausberg,KEIN_DELTA,Brandenburg
+3065,Eberswalde,KEIN_DELTA,Brandenburg
+3102,Magdeburg,KEIN_DELTA,Sachsen-Anhalt
+3103,Genthin,KEIN_DELTA,Sachsen-Anhalt
+3105,Haldensleben,KEIN_DELTA,Sachsen-Anhalt
+3106,Salzwedel,KEIN_DELTA,Sachsen-Anhalt
+3107,Staßfurt,KEIN_DELTA,Sachsen-Anhalt
+3108,Stendal,KEIN_DELTA,Sachsen-Anhalt
+3110,Halle(Saale),KEIN_DELTA,Sachsen-Anhalt
+3112,Merseburg,KEIN_DELTA,Sachsen-Anhalt
+3114,Dessau-Roßlau,KEIN_DELTA,Sachsen-Anhalt
+3115,Wittenberg,KEIN_DELTA,Sachsen-Anhalt
+3116,Bitterfeld-Wolfen,KEIN_DELTA,Sachsen-Anhalt
+3117,Quedlinburg,KEIN_DELTA,Sachsen-Anhalt
+3118,Eisleben,KEIN_DELTA,Sachsen-Anhalt
+3119,Naumburg,KEIN_DELTA,Sachsen-Anhalt
+3202,Dresden-Nord,KEIN_DELTA,Sachsen
+3203,Dresden-Süd,KEIN_DELTA,Sachsen
+3204,Bautzen,KEIN_DELTA,Sachsen
+3207,Görlitz,KEIN_DELTA,Sachsen
+3208,Löbau,KEIN_DELTA,Sachsen
+3209,Meißen,KEIN_DELTA,Sachsen
+3210,Pirna,KEIN_DELTA,Sachsen
+3213,Hoyerswerda,KEIN_DELTA,Sachsen
+3214,Chemnitz-Süd,KEIN_DELTA,Sachsen
+3215,Chemnitz-Mitte,KEIN_DELTA,Sachsen
+3217,Annaberg,KEIN_DELTA,Sachsen
+3218,Schwarzenberg,KEIN_DELTA,Sachsen
+3220,Freiberg,KEIN_DELTA,Sachsen
+3222,Mittweida,KEIN_DELTA,Sachsen
+3223,Plauen,KEIN_DELTA,Sachsen
+3224,Stollberg,KEIN_DELTA,Sachsen
+3227,Zwickau,KEIN_DELTA,Sachsen
+3228,Zschopau,KEIN_DELTA,Sachsen
+3231,LeipzigII,KEIN_DELTA,Sachsen
+3232,LeipzigI,KEIN_DELTA,Sachsen
+3236,Döbeln,KEIN_DELTA,Sachsen
+3237,Eilenburg,KEIN_DELTA,Sachsen
+3238,Grimma,KEIN_DELTA,Sachsen
+3239,Oschatz,KEIN_DELTA,Sachsen
+4070,Neubrandenburg-RIA(RentenempfängerimAusland),KEIN_DELTA,Mecklenburg-Vorpommern
+4072,Neubrandenburg,KEIN_DELTA,Mecklenburg-Vorpommern
+4075,Waren,KEIN_DELTA,Mecklenburg-Vorpommern
+4079,Rostock,KEIN_DELTA,Mecklenburg-Vorpommern
+4080,Wismar,KEIN_DELTA,Mecklenburg-Vorpommern
+4081,Ribnitz-Damgarten,KEIN_DELTA,Mecklenburg-Vorpommern
+4082,Stralsund,KEIN_DELTA,Mecklenburg-Vorpommern
+4084,Greifswald,KEIN_DELTA,Mecklenburg-Vorpommern
+4086,Güstrow,KEIN_DELTA,Mecklenburg-Vorpommern
+4087,Hagenow,KEIN_DELTA,Mecklenburg-Vorpommern
+4090,Schwerin,KEIN_DELTA,Mecklenburg-Vorpommern
+4151,Erfurt,KEIN_DELTA,Thüringen
+4154,Ilmenau,KEIN_DELTA,Thüringen
+4155,Eisenach,KEIN_DELTA,Thüringen
+4156,Gotha,KEIN_DELTA,Thüringen
+4157,Mühlhausen,KEIN_DELTA,Thüringen
+4159,Sondershausen,KEIN_DELTA,Thüringen
+4161,Gera,KEIN_DELTA,Thüringen
+4162,Jena,KEIN_DELTA,Thüringen
+4165,Pößneck,KEIN_DELTA,Thüringen
+4166,Altenburg,KEIN_DELTA,Thüringen
+4170,Südthüringen(170),KEIN_DELTA,Thüringen
+4171,Südthüringen(171),KEIN_DELTA,Thüringen
+5101,Dinslaken,KEIN_DELTA,Nordrhein-Westfalen (51)
+5102,Viersen,KEIN_DELTA,Nordrhein-Westfalen (51)
+5103,Düsseldorf-Altstadt,KEIN_DELTA,Nordrhein-Westfalen (51)
+5105,Düsseldorf-Nord,KEIN_DELTA,Nordrhein-Westfalen (51)
+5106,Düsseldorf-Süd,KEIN_DELTA,Nordrhein-Westfalen (51)
+5107,Duisburg-Hamborn,KEIN_DELTA,Nordrhein-Westfalen (51)
+5109,Duisburg-Süd,KEIN_DELTA,Nordrhein-Westfalen (51)
+5111,Essen-NordOst,KEIN_DELTA,Nordrhein-Westfalen (51)
+5112,Essen-Süd,KEIN_DELTA,Nordrhein-Westfalen (51)
+5113,Geldern,KEIN_DELTA,Nordrhein-Westfalen (51)
+5114,Grevenbroich,KEIN_DELTA,Nordrhein-Westfalen (51)
+5115,Kempen,KEIN_DELTA,Nordrhein-Westfalen (51)
+5116,Kleve,KEIN_DELTA,Nordrhein-Westfalen (51)
+5117,Krefeld,KEIN_DELTA,Nordrhein-Westfalen (51)
+5119,Kamp-Lintfort,KEIN_DELTA,Nordrhein-Westfalen (51)
+5120,MülheimanderRuhr,KEIN_DELTA,Nordrhein-Westfalen (51)
+5121,Mönchengladbach,KEIN_DELTA,Nordrhein-Westfalen (51)
+5122,Neuss,KEIN_DELTA,Nordrhein-Westfalen (51)
+5123,Oberhausen-Nord,KEIN_DELTA,Nordrhein-Westfalen (51)
+5124,Oberhausen-Süd,KEIN_DELTA,Nordrhein-Westfalen (51)
+5126,Remscheid,KEIN_DELTA,Nordrhein-Westfalen (51)
+5128,Solingen,KEIN_DELTA,Nordrhein-Westfalen (51)
+5130,Wesel,KEIN_DELTA,Nordrhein-Westfalen (51)
+5131,Wuppertal-Barmen,KEIN_DELTA,Nordrhein-Westfalen (51)
+5132,Wuppertal-Elberfeld,KEIN_DELTA,Nordrhein-Westfalen (51)
+5133,Düsseldorf-Mitte,KEIN_DELTA,Nordrhein-Westfalen (51)
+5134,Duisburg-West,KEIN_DELTA,Nordrhein-Westfalen (51)
+5135,Hilden,KEIN_DELTA,Nordrhein-Westfalen (51)
+5139,Velbert,KEIN_DELTA,Nordrhein-Westfalen (51)
+5147,Düsseldorf-Mettmann,KEIN_DELTA,Nordrhein-Westfalen (51)
+5201,Aachen-Stadt,KEIN_DELTA,Nordrhein-Westfalen (52)
+5202,Aachen-Kreis,KEIN_DELTA,Nordrhein-Westfalen (52)
+5203,Bergheim,KEIN_DELTA,Nordrhein-Westfalen (52)
+5204,BergischGladbach,KEIN_DELTA,Nordrhein-Westfalen (52)
+5205,Bonn-Innenstadt,KEIN_DELTA,Nordrhein-Westfalen (52)
+5206,Bonn-Außenstadt,KEIN_DELTA,Nordrhein-Westfalen (52)
+5207,Düren,KEIN_DELTA,Nordrhein-Westfalen (52)
+5208,Erkelenz,KEIN_DELTA,Nordrhein-Westfalen (52)
+5209,Euskirchen,KEIN_DELTA,Nordrhein-Westfalen (52)
+5210,Geilenkirchen,KEIN_DELTA,Nordrhein-Westfalen (52)
+5211,Schleiden,KEIN_DELTA,Nordrhein-Westfalen (52)
+5212,Gummersbach,KEIN_DELTA,Nordrhein-Westfalen (52)
+5213,Jülich,KEIN_DELTA,Nordrhein-Westfalen (52)
+5214,Köln(5214)(bis29.01.2027:Köln-Altstadt),KEIN_DELTA,Nordrhein-Westfalen (52)
+5215,Köln(5215)(bis29.01.2027:Köln-Mitte),KEIN_DELTA,Nordrhein-Westfalen (52)
+5216,Köln(5216)(bis29.01.2027:Köln-Porz),KEIN_DELTA,Nordrhein-Westfalen (52)
+5217,Köln(5217)(bis29.01.2027:Köln-Nord),KEIN_DELTA,Nordrhein-Westfalen (52)
+5218,Köln(5218)(bis29.01.2027:Köln-Ost),KEIN_DELTA,Nordrhein-Westfalen (52)
+5219,Köln(5219)(bis29.01.2027:Köln-Süd),KEIN_DELTA,Nordrhein-Westfalen (52)
+5220,Siegburg,KEIN_DELTA,Nordrhein-Westfalen (52)
+5221,Wipperfürth,KEIN_DELTA,Nordrhein-Westfalen (52)
+5222,SanktAugustin,KEIN_DELTA,Nordrhein-Westfalen (52)
+5223,Köln(5223)(bis29.01.2027:Köln-West),KEIN_DELTA,Nordrhein-Westfalen (52)
+5224,Brühl,KEIN_DELTA,Nordrhein-Westfalen (52)
+5230,Leverkusen,KEIN_DELTA,Nordrhein-Westfalen (52)
+5301,Ahaus,KEIN_DELTA,Nordrhein-Westfalen (53)
+5302,Altena,KEIN_DELTA,Nordrhein-Westfalen (53)
+5303,Arnsberg,KEIN_DELTA,Nordrhein-Westfalen (53)
+5304,Beckum,KEIN_DELTA,Nordrhein-Westfalen (53)
+5305,Bielefeld-Innenstadt,KEIN_DELTA,Nordrhein-Westfalen (53)
+5306,Bochum-Mitte,KEIN_DELTA,Nordrhein-Westfalen (53)
+5307,Borken,KEIN_DELTA,Nordrhein-Westfalen (53)
+5308,Bottrop,KEIN_DELTA,Nordrhein-Westfalen (53)
+5309,Brilon,KEIN_DELTA,Nordrhein-Westfalen (53)
+5310,Bünde,KEIN_DELTA,Nordrhein-Westfalen (53)
+5311,Steinfurt,KEIN_DELTA,Nordrhein-Westfalen (53)
+5312,Coesfeld,KEIN_DELTA,Nordrhein-Westfalen (53)
+5313,Detmold,KEIN_DELTA,Nordrhein-Westfalen (53)
+5314,Dortmund-West,KEIN_DELTA,Nordrhein-Westfalen (53)
+5315,Dortmund-Hörde,KEIN_DELTA,Nordrhein-Westfalen (53)
+5316,Dortmund-Unna,KEIN_DELTA,Nordrhein-Westfalen (53)
+5317,Dortmund-Ost,KEIN_DELTA,Nordrhein-Westfalen (53)
+5319,Gelsenkirchen,KEIN_DELTA,Nordrhein-Westfalen (53)
+5321,Hagen,KEIN_DELTA,Nordrhein-Westfalen (53)
+5322,Hamm,KEIN_DELTA,Nordrhein-Westfalen (53)
+5323,Hattingen,KEIN_DELTA,Nordrhein-Westfalen (53)
+5324,Herford,KEIN_DELTA,Nordrhein-Westfalen (53)
+5325,Herne,KEIN_DELTA,Nordrhein-Westfalen (53)
+5326,Höxter,KEIN_DELTA,Nordrhein-Westfalen (53)
+5327,Ibbenbüren,KEIN_DELTA,Nordrhein-Westfalen (53)
+5328,Iserlohn,KEIN_DELTA,Nordrhein-Westfalen (53)
+5329,Lemgo,KEIN_DELTA,Nordrhein-Westfalen (53)
+5330,Lippstadt,KEIN_DELTA,Nordrhein-Westfalen (53)
+5331,Lübbecke,KEIN_DELTA,Nordrhein-Westfalen (53)
+5332,Lüdenscheid,KEIN_DELTA,Nordrhein-Westfalen (53)
+5333,Lüdinghausen,KEIN_DELTA,Nordrhein-Westfalen (53)
+5334,Meschede,KEIN_DELTA,Nordrhein-Westfalen (53)
+5335,Minden,KEIN_DELTA,Nordrhein-Westfalen (53)
+5336,Münster-Außenstadt,KEIN_DELTA,Nordrhein-Westfalen (53)
+5337,Münster-Innenstadt,KEIN_DELTA,Nordrhein-Westfalen (53)
+5338,Olpe,KEIN_DELTA,Nordrhein-Westfalen (53)
+5339,Paderborn,KEIN_DELTA,Nordrhein-Westfalen (53)
+5340,Recklinghausen,KEIN_DELTA,Nordrhein-Westfalen (53)
+5341,Schwelm,KEIN_DELTA,Nordrhein-Westfalen (53)
+5342,Siegen,KEIN_DELTA,Nordrhein-Westfalen (53)
+5343,Soest,KEIN_DELTA,Nordrhein-Westfalen (53)
+5345,Warburg,KEIN_DELTA,Nordrhein-Westfalen (53)
+5346,Warendorf,KEIN_DELTA,Nordrhein-Westfalen (53)
+5347,Wiedenbrück,KEIN_DELTA,Nordrhein-Westfalen (53)
+5348,Witten,KEIN_DELTA,Nordrhein-Westfalen (53)
+5349,Bielefeld-Außenstadt,KEIN_DELTA,Nordrhein-Westfalen (53)
+5350,Bochum-Süd,KEIN_DELTA,Nordrhein-Westfalen (53)
+5351,Gütersloh,KEIN_DELTA,Nordrhein-Westfalen (53)
+5359,Marl,KEIN_DELTA,Nordrhein-Westfalen (53)
+5380,LandesamtzurBekämpfungderFinanzkriminalität(LBFNRW),KEIN_DELTA,Nordrhein-Westfalen (53)
+9101,Augsburg-StadtArbeitnehmerbereich(101),KEIN_DELTA,Bayern (91)
+9102,Augsburg-Land,KEIN_DELTA,Bayern (91)
+9103,Augsburg-Stadt(103),KEIN_DELTA,Bayern (91)
+9104,Wolfratshausen-BadTölz(104),KEIN_DELTA,Bayern (91)
+9105,Berchtesgaden-Laufen,KEIN_DELTA,Bayern (91)
+9106,Burghausen,KEIN_DELTA,Bayern (91)
+9107,Dachau,KEIN_DELTA,Bayern (91)
+9108,Deggendorf,KEIN_DELTA,Bayern (91)
+9109,Dillingen,KEIN_DELTA,Bayern (91)
+9110,Dingolfing,KEIN_DELTA,Bayern (91)
+9111,NördlingenmitAStDonauwörth(111),KEIN_DELTA,Bayern (91)
+9112,Ebersberg,KEIN_DELTA,Bayern (91)
+9113,Eggenfelden,KEIN_DELTA,Bayern (91)
+9114,Erding,KEIN_DELTA,Bayern (91)
+9115,Freising,KEIN_DELTA,Bayern (91)
+9117,Fürstenfeldbruck,KEIN_DELTA,Bayern (91)
+9119,Garmisch-Partenkirchen,KEIN_DELTA,Bayern (91)
+9121,Günzburg,KEIN_DELTA,Bayern (91)
+9123,Kempten-Immenstadt(123),KEIN_DELTA,Bayern (91)
+9124,Ingolstadt,KEIN_DELTA,Bayern (91)
+9125,Kaufbeurenm.AStFüssen,KEIN_DELTA,Bayern (91)
+9126,Kelheim,KEIN_DELTA,Bayern (91)
+9127,Kempten-Immenstadt(127),KEIN_DELTA,Bayern (91)
+9131,LandsbergamLech,KEIN_DELTA,Bayern (91)
+9132,Landshut,KEIN_DELTA,Bayern (91)
+9134,Lindau,KEIN_DELTA,Bayern (91)
+9138,Memmingen-Mindelheim(138),KEIN_DELTA,Bayern (91)
+9139,Miesbach,KEIN_DELTA,Bayern (91)
+9140,Memmingen-Mindelheim(140),KEIN_DELTA,Bayern (91)
+9141,Mühldorf,KEIN_DELTA,Bayern (91)
+9142,MünchenBewertungdesGrundbesitzes,KEIN_DELTA,Bayern (91)
+9143,München(143)Körperschaften/PersonenGesellschaften,KEIN_DELTA,Bayern (91)
+9144,München(144)Gewinneinkünfte,KEIN_DELTA,Bayern (91)
+9145,München(145)Gewinneinkünfte,KEIN_DELTA,Bayern (91)
+9146,München(146)Gewinneinkünfte,KEIN_DELTA,Bayern (91)
+9147,München(147)Gewinneinkünfte,KEIN_DELTA,Bayern (91)
+9148,München(148)Gewinneinkünfte,KEIN_DELTA,Bayern (91)
+9151,Neu-Ulm,KEIN_DELTA,Bayern (91)
+9152,NördlingenmitAStDonauwörth(152),KEIN_DELTA,Bayern (91)
+9153,PassaumitAußenstellen,KEIN_DELTA,Bayern (91)
+9154,Pfaffenhofen,KEIN_DELTA,Bayern (91)
+9156,Rosenheimm.AStWasserburg,KEIN_DELTA,Bayern (91)
+9157,Grafenau,KEIN_DELTA,Bayern (91)
+9159,Schrobenhausenm.AStNeuburg,KEIN_DELTA,Bayern (91)
+9161,Starnberg,KEIN_DELTA,Bayern (91)
+9162,Straubing,KEIN_DELTA,Bayern (91)
+9163,Traunstein,KEIN_DELTA,Bayern (91)
+9168,Weilheim-Schongau,KEIN_DELTA,Bayern (91)
+9169,Wolfratshausen-BadTölz(169),KEIN_DELTA,Bayern (91)
+9170,Zwieselm.AStViechtach,KEIN_DELTA,Bayern (91)
+9171,Eichstätt,KEIN_DELTA,Bayern (91)
+9181,München(181)Überschusseinkünfte,KEIN_DELTA,Bayern (91)
+9182,München(182)Überschusseinkünfteu.BeschränktSteuerpfl.,KEIN_DELTA,Bayern (91)
+9183,München(183)Überschusseinkünfte,KEIN_DELTA,Bayern (91)
+9184,München(184)Überschusseinkünfte,KEIN_DELTA,Bayern (91)
+9185,München(185)Überschusseinkünfte,KEIN_DELTA,Bayern (91)
+9201,Amberg,KEIN_DELTA,Bayern (92)
+9202,ObernburgamMainmitAußenstelleAmorbach,KEIN_DELTA,Bayern (92)
+9203,Mittelfranken-West(203)(bis31.12.2025FAAnsbachmitAußenstellen),KEIN_DELTA,Bayern (92)
+9204,Aschaffenburg,KEIN_DELTA,Bayern (92)
+9205,BadKissingen,KEIN_DELTA,Bayern (92)
+9206,BadNeustadta.d.S.,KEIN_DELTA,Bayern (92)
+9207,Bamberg,KEIN_DELTA,Bayern (92)
+9208,Bayreuth,KEIN_DELTA,Bayern (92)
+9211,ChammitAußenstelleBadKötzting,KEIN_DELTA,Bayern (92)
+9212,Coburg,KEIN_DELTA,Bayern (92)
+9216,Mittelfranken-Ost(216)(bis31.12.2025FAErlangen),KEIN_DELTA,Bayern (92)
+9217,Forchheim,KEIN_DELTA,Bayern (92)
+9218,Mittelfranken-West(218)(bis31.12.2025FAFürth),KEIN_DELTA,Bayern (92)
+9220,Mittelfranken-West(220)(bis31.12.2025FAGunzenhausen),KEIN_DELTA,Bayern (92)
+9221,Mittelfranken-Ost(221)(bis31.12.2025FAHersbruck),KEIN_DELTA,Bayern (92)
+9222,Mittelfranken-Ost(222)(bis31.12.2025FAHilpoltstein),KEIN_DELTA,Bayern (92)
+9223,HofmitAußenstellen,KEIN_DELTA,Bayern (92)
+9227,Kitzingen,KEIN_DELTA,Bayern (92)
+9228,Kronach,KEIN_DELTA,Bayern (92)
+9229,Kulmbach,KEIN_DELTA,Bayern (92)
+9230,Lichtenfels,KEIN_DELTA,Bayern (92)
+9231,Lohra.MainmitAußenstellen,KEIN_DELTA,Bayern (92)
+9232,Lohra.MainmitAußenstellen-Grunderwerbsteuer,KEIN_DELTA,Bayern (92)
+9235,Neumarkti.d.Opf.,KEIN_DELTA,Bayern (92)
+9238,Nürnberg(238)(bis31.12.2025FANürnberg-Nord),KEIN_DELTA,Bayern (92)
+9240,Nürnberg(240)(bis31.12.2025FANürnberg-Süd),KEIN_DELTA,Bayern (92)
+9241,Nürnberg(241)(bis31.12.2025FANürnberg-Zentral),KEIN_DELTA,Bayern (92)
+9244,Regensburg,KEIN_DELTA,Bayern (92)
+9247,Mittelfranken-Ost(247)(bis31.12.2025FASchwabach),KEIN_DELTA,Bayern (92)
+9248,SchwandorfmitAußenstelleNeunburgv.W.,KEIN_DELTA,Bayern (92)
+9249,Schweinfurt,KEIN_DELTA,Bayern (92)
+9252,Mittelfranken-West(252)(bis31.12.2025FAUffenheim),KEIN_DELTA,Bayern (92)
+9254,Waldsassen,KEIN_DELTA,Bayern (92)
+9255,Weideni.d.Opf.,KEIN_DELTA,Bayern (92)
+9257,WürzburgmitAußenstelleOchsenfurt,KEIN_DELTA,Bayern (92)
+9258,WunsiedelmitAußenstelleSelb,KEIN_DELTA,Bayern (92)
+9259,ZeilamMainmitAußenstelleEbern,KEIN_DELTA,Bayern (92)
