@@ -29,6 +29,7 @@ class EricClient:
     ERIC_SENDE = 1 << 2
     ERIC_DRUCKE = 1 << 5
     ERIC_PRUEFE_HINWEISE = 1 << 7
+    ERIC_VALIDIERE_OHNE_FREIGABEDATUM = 1 << 8
 
     class _EricVerschluesselungsParameter(ctypes.Structure):
         _fields_ = [
@@ -178,6 +179,7 @@ class EricClient:
         xml_payload: str,
         data_type_version: str,
         check_hints: bool = False,
+        ignore_release_date: bool = False,
     ) -> str:
         """Validate an XML payload without sending it.
 
@@ -200,9 +202,12 @@ class EricClient:
         try:
             eric_response_buffer = self._create_response_buffer()
             server_response_buffer = self._create_response_buffer()
-            flags = self.ERIC_VALIDIERE | (
-                self.ERIC_PRUEFE_HINWEISE if check_hints else 0
+            validate_flag = (
+                self.ERIC_VALIDIERE_OHNE_FREIGABEDATUM
+                if ignore_release_date
+                else self.ERIC_VALIDIERE
             )
+            flags = validate_flag | (self.ERIC_PRUEFE_HINWEISE if check_hints else 0)
             process_code = self._process_send(
                 xml_payload=xml_payload,
                 data_type_version=data_type_version,

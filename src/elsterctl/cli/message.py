@@ -242,10 +242,22 @@ def send_message(
         "Validation only — ERiC does not allow hints together with a send."
     ),
 )
+@click.option(
+    "--ohne-freigabedatum",
+    "ignore_release_date",
+    is_flag=True,
+    default=False,
+    help=(
+        "Validate without the release-date check (ERIC_VALIDIERE_OHNE_FREIGABEDATUM), "
+        "e.g. for forms of a future assessment period that are not released yet. "
+        "Validation only, cannot be combined with a send."
+    ),
+)
 def check_message(
     xml_path: Path,
     data_type_version: str,
     check_hints: bool,
+    ignore_release_date: bool,
 ) -> None:
     """Validate a message XML without sending it to ELSTER."""
     service = MessageCheckService()
@@ -253,6 +265,7 @@ def check_message(
         xml_path=xml_path,
         data_type_version=data_type_version,
         check_hints=check_hints,
+        ignore_release_date=ignore_release_date,
     )
 
     try:

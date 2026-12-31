@@ -90,3 +90,27 @@ def test_message_check_cli_command(monkeypatch, tmp_path: Path) -> None:
 
     assert result.exit_code == 0, result.output
     assert "ERiC result code: 0" in result.output
+
+
+def test_message_check_service_passes_ignore_release_date(tmp_path: Path) -> None:
+    xml_path = _write_file(tmp_path / "message.xml", "<Elster />")
+
+    created: list = []
+    base_client = _FakeEricClient
+
+    class RecordingEricClient(base_client):
+        def __init__(self) -> None:
+            super().__init__()
+            created.append(self)
+
+    service = MessageCheckService(eric_client_factory=RecordingEricClient)
+    service.check(
+        MessageCheckRequest(
+            xml_path=xml_path,
+            data_type_version="SonstigeNachrichten_22",
+            ignore_release_date=True,
+        )
+    )
+
+    assert created[0].last_kwargs is not None
+    assert created[0].last_kwargs["ignore_release_date"] is True

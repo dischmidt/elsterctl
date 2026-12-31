@@ -42,3 +42,8 @@ Hinweisprüfung (ERIC_PRUEFE_HINWEISE) geht NICHT mit senden zusammen
 siehe Entwicklerhandbuch Tabelle 6-2: EBV-7/8/9 sind ohne Versand):
     elsterctl message check --xml examples/test-message.xml \
         --data-type-version SonstigeNachrichten_22 --hinweise
+
+Validieren ohne Freigabedatum-Pruefung (ERIC_VALIDIERE_OHNE_FREIGABEDATUM):
+    elsterctl message check --xml examples/test-message.xml \
+        --data-type-version SonstigeNachrichten_22 --ohne-freigabedatum
+Kombinierbar mit --hinweise; nur ohne Versand (EBV-2/EBV-9).

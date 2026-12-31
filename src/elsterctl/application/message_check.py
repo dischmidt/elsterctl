@@ -15,6 +15,7 @@ class MessageCheckRequest:
     xml_path: Path
     data_type_version: str
     check_hints: bool = False
+    ignore_release_date: bool = False
 
 
 @dataclass(frozen=True)
@@ -42,6 +43,7 @@ class MessageCheckService:
             xml_payload=xml_payload,
             data_type_version=request.data_type_version,
             check_hints=request.check_hints,
+            ignore_release_date=request.ignore_release_date,
         )
 
         return MessageCheckResult(result_code=0, eric_response_xml=eric_response_xml)
