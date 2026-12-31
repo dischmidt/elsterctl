@@ -149,6 +149,16 @@ def create_template(
     show_default=True,
     help="Run ERiC validation before submission.",
 )
+@click.option(
+    "--pdf",
+    "pdf_path",
+    type=click.Path(dir_okay=False, path_type=Path),
+    default=None,
+    help=(
+        "Write ERiC's Uebertragungsprotokoll PDF (For your records) to this path "
+        "after the ELSTER acceptance server accepted the data."
+    ),
+)
 @click.pass_context
 def send_message(
     ctx: click.Context,
@@ -157,6 +167,7 @@ def send_message(
     pin_env: str,
     data_type_version: str,
     validate_before_send: bool,
+    pdf_path: Path | None,
 ) -> None:
     """Send a message XML via ERiC."""
     transfer_mode = get_effective_transfer_mode(ctx)
@@ -183,6 +194,7 @@ def send_message(
         data_type_version=data_type_version,
         transfer_mode=transfer_mode,
         validate_before_send=validate_before_send,
+        pdf_path=pdf_path,
     )
 
     try:
@@ -193,6 +205,11 @@ def send_message(
     click.echo(f"ERiC result code: {result.result_code}")
     if result.transfer_ticket:
         click.echo(f"Transfer ticket: {result.transfer_ticket}")
+    if pdf_path is not None:
+        if pdf_path.exists():
+            click.echo(f"PDF written to: {pdf_path}")
+        else:
+            click.echo(f"PDF not created (ERiC did not write {pdf_path}).")
     click.echo("Message submission completed.")
 
 

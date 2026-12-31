@@ -27,12 +27,26 @@ class EricClient:
 
     ERIC_VALIDIERE = 1 << 1
     ERIC_SENDE = 1 << 2
+    ERIC_DRUCKE = 1 << 5
 
     class _EricVerschluesselungsParameter(ctypes.Structure):
         _fields_ = [
             ("version", ctypes.c_uint32),
             ("zertifikatHandle", ctypes.c_uint32),
             ("pin", ctypes.c_char_p),
+        ]
+
+    class _EricDruckParameter(ctypes.Structure):
+        """Mirror of ERiC `eric_druck_parameter_t` (struct version 4)."""
+
+        _fields_ = [
+            ("version", ctypes.c_uint32),
+            ("vorschau", ctypes.c_uint32),
+            ("duplexDruck", ctypes.c_uint32),
+            ("pdfName", ctypes.c_char_p),
+            ("fussText", ctypes.c_char_p),
+            ("pdfCallback", ctypes.c_void_p),
+            ("pdfCallbackBenutzerdaten", ctypes.c_void_p),
         ]
 
     def __init__(self) -> None:
@@ -59,6 +73,7 @@ class EricClient:
         certificate_path: Path,
         certificate_pin: str,
         validate_before_send: bool,
+        pdf_path: Path | None = None,
     ) -> EricSubmitResult:
         """Submit XML payload via ERiC using certificate-based authentication.
 
@@ -89,10 +104,30 @@ class EricClient:
             server_response_buffer = self._create_response_buffer()
 
             flags = self.ERIC_SENDE | (self.ERIC_VALIDIERE if validate_before_send else 0)
+            druck_params: ctypes.c_void_p | None = None
+            if pdf_path is not None:
+                # ERiC creates the Uebertragungsprotokoll PDF after the ELSTER
+                # acceptance server accepted the data, but only with ERIC_DRUCKE
+                # and a pdfName pointing to the target file.
+                flags |= self.ERIC_DRUCKE
+                druck_parameter = self._EricDruckParameter(
+                    version=4,
+                    vorschau=0,
+                    duplexDruck=0,
+                    pdfName=str(pdf_path).encode("utf-8"),
+                    fussText=None,
+                    pdfCallback=None,
+                    pdfCallbackBenutzerdaten=None,
+                )
+                druck_params = ctypes.cast(
+                    ctypes.pointer(druck_parameter), ctypes.c_void_p
+                )
+
             process_code = self._process_send(
                 xml_payload=xml_payload,
                 data_type_version=data_type_version,
                 flags=flags,
+                druck_params=druck_params,
                 cert_params=ctypes.pointer(cert_params),
                 eric_response_buffer=eric_response_buffer,
                 server_response_buffer=server_response_buffer,
@@ -221,6 +256,7 @@ class EricClient:
         xml_payload: str,
         data_type_version: str,
         flags: int,
+        druck_params: ctypes.c_void_p | None,
         cert_params: ctypes.c_void_p,
         eric_response_buffer: ctypes.c_void_p,
         server_response_buffer: ctypes.c_void_p,
@@ -242,7 +278,7 @@ class EricClient:
             xml_payload.encode("utf-8"),
             data_type_version.encode("utf-8"),
             flags,
-            None,
+            druck_params,
             cert_params,
             None,
             eric_response_buffer,

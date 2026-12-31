@@ -19,6 +19,7 @@ class MessageSendRequest:
     data_type_version: str
     transfer_mode: str
     validate_before_send: bool
+    pdf_path: Path | None = None
 
 
 @dataclass(frozen=True)
@@ -63,6 +64,7 @@ class MessageSendService:
             certificate_path=request.certificate_path,
             certificate_pin=cert_pin,
             validate_before_send=request.validate_before_send,
+            pdf_path=request.pdf_path,
         )
 
         return MessageSendResult(

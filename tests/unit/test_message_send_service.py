@@ -100,3 +100,38 @@ def test_message_send_service_maps_eric_result(tmp_path: Path, monkeypatch) -> N
     assert result.transfer_ticket == "transfer-ticket"
     assert "EricAntwort" in result.eric_response_xml
     assert "ServerAntwort" in result.server_response_xml
+
+
+def test_message_send_service_passes_pdf_path(tmp_path: Path, monkeypatch) -> None:
+    xml_path = _write_file(
+        tmp_path / "message.xml",
+        "<TransferHeader><Testmerker>700000004</Testmerker></TransferHeader>",
+    )
+    cert_path = _write_file(tmp_path / "cert.pfx", "dummy")
+    pdf_path = tmp_path / "protokoll.pdf"
+
+    monkeypatch.setenv("ELSTER_CERT_PIN", "1234")
+
+    created: list = []
+    base_client = _FakeEricClient
+
+    class RecordingEricClient(base_client):
+        def __init__(self) -> None:
+            super().__init__()
+            created.append(self)
+
+    service = MessageSendService(eric_client_factory=RecordingEricClient)
+    service.send(
+        MessageSendRequest(
+            xml_path=xml_path,
+            certificate_path=cert_path,
+            pin_env_var="ELSTER_CERT_PIN",
+            data_type_version="SonstigeNachrichten_22",
+            transfer_mode="test",
+            validate_before_send=True,
+            pdf_path=pdf_path,
+        )
+    )
+
+    assert created[0].last_kwargs is not None
+    assert created[0].last_kwargs["pdf_path"] == pdf_path

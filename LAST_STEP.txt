@@ -27,3 +27,12 @@ Next: retrieve the own Hersteller-ID from the ELSTER developer portal
 (login in Nextcloud/EuroTrade-Gateway/ELSTER/ERiC/Credentials.txt), then
 put it into the TransferHeader XML (elsterctl --hersteller-id is parsed
 but not yet wired into the payload).
+
+PDF (Uebertragungsprotokoll, "Fuer Ihre Unterlagen"):
+    elsterctl --transfer-mode test --certificate certs/test-soft-pse.pfx \
+        message send --xml examples/test-message.xml \
+        --data-type-version SonstigeNachrichten_22 --pdf ./protokoll.pdf
+
+ERiC erzeugt das PDF erst NACH Annahme durch den ELSTER-Annahmeserver
+(Schritt 5, eric_druck_parameter_t version 4, Flag ERIC_DRUCKE = 1<<5).
+Ohne Hersteller-ID scheitert der Lauf vorher, also entsteht (noch) kein PDF.
