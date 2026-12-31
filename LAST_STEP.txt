@@ -47,3 +47,7 @@ Validieren ohne Freigabedatum-Pruefung (ERIC_VALIDIERE_OHNE_FREIGABEDATUM):
     elsterctl message check --xml examples/test-message.xml \
         --data-type-version SonstigeNachrichten_22 --ohne-freigabedatum
 Kombinierbar mit --hinweise; nur ohne Versand (EBV-2/EBV-9).
+
+Maschinenlesbare Ausgabe: --json (send: result_code, transfer_ticket,
+pdf_path, pdf_written, eric_response_xml, server_response_xml; check:
+result_code, eric_response_xml). Ersetzt die Textausgabe, ein JSON-Objekt.

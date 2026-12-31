@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 from pathlib import Path
 from textwrap import dedent
 
@@ -163,6 +164,16 @@ def create_template(
         "after the ELSTER acceptance server accepted the data."
     ),
 )
+@click.option(
+    "--json",
+    "as_json",
+    is_flag=True,
+    default=False,
+    help=(
+        "Print a single JSON object with result_code, transfer_ticket, pdf_path, "
+        "eric_response_xml and server_response_xml instead of human-readable text."
+    ),
+)
 @click.pass_context
 def send_message(
     ctx: click.Context,
@@ -172,10 +183,12 @@ def send_message(
     data_type_version: str,
     validate_before_send: bool,
     pdf_path: Path | None,
+    as_json: bool,
 ) -> None:
     """Send a message XML via ERiC."""
     transfer_mode = get_effective_transfer_mode(ctx)
-    click.echo(f"Effective transfer mode: {transfer_mode}")
+    if not as_json:
+        click.echo(f"Effective transfer mode: {transfer_mode}")
 
     effective_certificate_path = certificate_path
     if effective_certificate_path is None:
@@ -205,6 +218,23 @@ def send_message(
         result = service.send(request)
     except (ValueError, EricError) as exc:
         raise click.ClickException(str(exc)) from exc
+
+    if as_json:
+        click.echo(
+            json.dumps(
+                {
+                    "result_code": result.result_code,
+                    "transfer_ticket": result.transfer_ticket,
+                    "pdf_path": str(pdf_path) if pdf_path is not None else None,
+                    "pdf_written": (
+                        pdf_path.exists() if pdf_path is not None else None
+                    ),
+                    "eric_response_xml": result.eric_response_xml,
+                    "server_response_xml": result.server_response_xml,
+                }
+            )
+        )
+        return
 
     click.echo(f"ERiC result code: {result.result_code}")
     if result.transfer_ticket:
@@ -253,11 +283,22 @@ def send_message(
         "Validation only, cannot be combined with a send."
     ),
 )
+@click.option(
+    "--json",
+    "as_json",
+    is_flag=True,
+    default=False,
+    help=(
+        "Print a single JSON object with result_code and eric_response_xml "
+        "instead of human-readable text."
+    ),
+)
 def check_message(
     xml_path: Path,
     data_type_version: str,
     check_hints: bool,
     ignore_release_date: bool,
+    as_json: bool,
 ) -> None:
     """Validate a message XML without sending it to ELSTER."""
     service = MessageCheckService()
@@ -272,6 +313,17 @@ def check_message(
         result = service.check(request)
     except (ValueError, EricError) as exc:
         raise click.ClickException(str(exc)) from exc
+
+    if as_json:
+        click.echo(
+            json.dumps(
+                {
+                    "result_code": result.result_code,
+                    "eric_response_xml": result.eric_response_xml,
+                }
+            )
+        )
+        return
 
     click.echo(f"ERiC result code: {result.result_code}")
     if result.eric_response_xml:
