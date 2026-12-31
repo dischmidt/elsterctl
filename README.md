@@ -29,6 +29,9 @@ For maintainers, see `docs/writing-style.md`.
 ## Features
 
 - Send "other messages" (Sonstige Nachrichten) to German tax offices
+- Validate message XML without sending ("check", hints, release-date check)
+- Write ERiC's transfer protocol PDF (`--pdf`)
+- JSON output for scripts and automation (`--json`)
 - Submit VAT advance returns (Umsatzsteuer-Voranmeldung)
 - Submit VAT annual returns (Umsatzsteuer-Jahreserklärung)
 - Submit address changes
@@ -65,8 +68,8 @@ source scripts/use-local-eric.sh && elsterctl --help
 ### Prerequisites
 
 - Python 3.11+
-- ERiC Release 43 package (from official ELSTER distribution)
-- macOS shell (`zsh`)
+- ERiC package (from official ELSTER distribution; Release 43 or newer)
+- macOS or Linux
 
 ### 1) Clone and set up Python environment
 
@@ -99,12 +102,17 @@ unzip vendor/eric/inbox/eric_43_*.zip -d vendor/eric/runtime/
 ### 3) Configure ERiC library path
 
 `elsterctl` loads ERiC via `ctypes` and requires the environment variable
-`ELSTER_ERIC_LIB` to point to the ERiC dynamic library (`.dylib` on macOS).
+`ELSTER_ERIC_LIB` to point to the ERiC dynamic library (`.dylib` on macOS,
+`.so` on Linux).
 
-Manual example:
+Manual examples:
 
 ```bash
+# macOS
 export ELSTER_ERIC_LIB="$(pwd)/vendor/eric/runtime/path/to/libericapi.dylib"
+
+# Linux
+export ELSTER_ERIC_LIB="$(pwd)/vendor/eric/runtime/ERiC-43.3.2.0/Linux-x86_64/lib/libericapi.so"
 ```
 
 Auto-detect helper script:
@@ -128,20 +136,20 @@ elsterctl --help
 python -m pytest -q
 ```
 
-If no `.dylib` is found, verify that the ERiC archive was extracted under
+If no `.dylib`/`.so` is found, verify that the ERiC archive was extracted under
 `vendor/eric/runtime/` and contains the ERiC shared library.
 
 For additional macOS notes, see `docs/eric-macos-install.md`.
 
 ### Troubleshooting
 
-- `No ERiC .dylib found under: vendor/eric/runtime`
+- `No ERiC .dylib/.so found under: vendor/eric/runtime`
   - Ensure the archive was extracted into `vendor/eric/runtime/`.
-  - Check available libraries: `find vendor/eric/runtime -type f -name "*.dylib"`.
+  - Check available libraries: `find vendor/eric/runtime -type f \( -name "*.dylib" -o -name "*.so" \)`.
 
 - `Environment variable ELSTER_ERIC_LIB is not set`
   - Run `source scripts/use-local-eric.sh` in the current shell.
-  - Or export manually with the absolute `.dylib` path.
+  - Or export manually with the absolute library path.
 
 - `Failed to load ERiC library`
   - Verify the path points to a real file and not a directory.
@@ -199,25 +207,95 @@ elsterctl message create-template \
   --subject "Test message" \
   --body "Hello from elsterctl"
 
-elsterctl message send \
+elsterctl --transfer-mode test --certificate /path/to/certificate.pfx \
+  message send \
   --xml ./message.xml \
-  --certificate /path/to/certificate.pfx \
-  --data-type-version TH11
+  --data-type-version SonstigeNachrichten_22
+```
 
+`create-template` writes a TransferHeader + Nutzdaten skeleton in the
+"ElsterNachricht" procedure for the `SonstigeNachrichten` data type.
+Adjust `<Empfaenger id="F">` (four-digit Finanzamtsnummer, see
+`data/finanzaemter.csv`) and `<HerstellerID>` before sending.
+
+For "Sonstige Nachrichten" the data type version comes from the ELSTER
+Datenartversionmatrix (`Verfahren=ElsterNachricht`,
+`DatenArt=SonstigeNachrichten`, current version `22`). `TH11` is only
+the TransferHeader version and is not a data type version.
+
+`message send` options:
+
+- `--validate/--no-validate` --- validate before sending (default: on)
+- `--pdf <path>` --- write ERiC's "Übertragungsprotokoll" PDF for your
+  records. ERiC creates it only after the ELSTER acceptance server
+  accepted the data (step 5 of ERiC processing, flag `ERIC_DRUCKE`
+  plus an `eric_druck_parameter_t` pointing to the file).
+- `--json` --- print one JSON object (`result_code`, `transfer_ticket`,
+  `pdf_path`, `pdf_written`, `eric_response_xml`,
+  `server_response_xml`) instead of human-readable text
+
+Test transfer mode requires a `<Testmerker>` element in the XML transfer
+header; `elsterctl` refuses to run test mode without one.
+
+Examples:
+
+```bash
 elsterctl --test-transfer-mode message send \
   --xml ./message.xml \
-  --certificate /path/to/certificate.pfx
+  --certificate /path/to/certificate.pfx \
+  --data-type-version SonstigeNachrichten_22
 
 elsterctl --transfer-mode prod --test-transfer-mode message send \
   --xml ./message.xml \
-  --certificate /path/to/certificate.pfx
+  --certificate /path/to/certificate.pfx \
+  --data-type-version SonstigeNachrichten_22
+
+elsterctl --transfer-mode test --certificate /path/to/certificate.pfx \
+  message send \
+  --xml ./message.xml \
+  --data-type-version SonstigeNachrichten_22 \
+  --pdf ./protokoll.pdf \
+  --json
 ```
 
-Optional:
+The ERiC processing flags used by `elsterctl`:
+
+- `ERIC_VALIDIERE` (1 << 1) --- default validation before sending
+- `ERIC_SENDE` (1 << 2) --- always set for `message send`
+- `ERIC_DRUCKE` (1 << 5) --- set by `--pdf`
+- `ERIC_PRUEFE_HINWEISE` (1 << 7) --- `--hinweise` on `message check`
+- `ERIC_VALIDIERE_OHNE_FREIGABEDATUM` (1 << 8) ---
+  `--ohne-freigabedatum` on `message check`
+
+### Message Validation (no transfer)
+
+Validate an XML without sending it to ELSTER:
 
 ```bash
-elsterctl message status --id <transfer-ticket>
-elsterctl message list
+elsterctl message check \
+  --xml ./message.xml \
+  --data-type-version SonstigeNachrichten_22 \
+  --hinweise
+```
+
+Options:
+
+- `--hinweise/--no-hinweise` --- run the ERiC hint check
+  (`ERIC_PRUEFE_HINWEISE`). ERiC only permits this in validation-only
+  use cases and rejects it together with a send (`result_code`
+  610001218).
+- `--ohne-freigabedatum` --- validate without the release-date check
+  (`ERIC_VALIDIERE_OHNE_FREIGABEDATUM`), e.g. for forms of a future
+  assessment period that is not released yet. Cannot be combined with
+  a send.
+- `--json` --- print `{"result_code": ..., "eric_response_xml": ...}`
+
+No certificate is required for `message check` (ERiC expects a NULL
+crypto parameter without a send).
+
+Other message commands:
+
+```bash
 elsterctl message fetch-inbox --limit 50 --unread-only
 ```
 
